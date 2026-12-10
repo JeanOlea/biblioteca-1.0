@@ -1,3 +1,7 @@
+CREATE DATABASE IF NOT EXISTS biblioteca;
+
+USE biblioteca;
+
 DROP TABLE IF EXISTS prestamos;
 
 DROP TABLE IF EXISTS libros;
